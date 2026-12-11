@@ -88,6 +88,17 @@ Clients rate the work **5.0 across 7 five-star reviews** on Upwork and Fiverr.
 
 ---
 
+### Open source: Claude Code skills
+
+The review checklists I run on app rescues, published as free [Claude Code skills](https://github.com/shuja609/claude-skills). Each returns a prioritised report and changes nothing until you approve.
+
+- **[supabase-rls-audit](https://github.com/shuja609/claude-skills/tree/main/skills/supabase-rls-audit)**: row-level security, policies, keys and storage
+- **[stripe-billing-check](https://github.com/shuja609/claude-skills/tree/main/skills/stripe-billing-check)**: webhooks, idempotency and subscription sync
+- **[ai-built-app-launch-check](https://github.com/shuja609/claude-skills/tree/main/skills/ai-built-app-launch-check)**: a five-area pass/fail check for Lovable, Replit and Cursor apps
+- **[nextjs-sanity-prelaunch-check](https://github.com/shuja609/claude-skills/tree/main/skills/nextjs-sanity-prelaunch-check)**: tokens, preview, revalidation and SEO for Next.js + Sanity sites
+
+---
+
 ### Final-year project: InteGrow
 
 A Windows desktop app where **26 specialised AI agents** take software from plain-English requirements to UML, code, tests and deployment configs, committing every artifact to GitHub. Built with Muskan Tariq and Amna Hassan at FAST NUCES, supervised by Dr. Muhammad Bilal.
