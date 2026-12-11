@@ -133,11 +133,6 @@ App rescues, SaaS products and multi-phase platform work, rated 5.0 by clients o
 - Implemented process automation workflows using n8n and contributed to an ERP system
 - Integrated new features and resolved bugs in an agile team
 
-**Full Stack Developer Intern** — Craftlab *(Jun 2024 – Aug 2024)*
-- Built a client dashboard with React and integrated REST APIs for real-time order tracking
-- Developed a reusable UI component library and responsive layouts
-- Wrote automated tests and helped set up staging deployments with GitHub Actions
-
 **BS Software Engineering** — FAST NUCES, Islamabad *(2022 – 2026)*
 
 ---
