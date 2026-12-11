@@ -138,7 +138,7 @@ App rescues, SaaS products and multi-phase platform work, rated 5.0 by clients o
 ---
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shuja609&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+  <img src="https://ghchart.rshah.org/216e39/shuja609" alt="Contribution graph" width="100%" />
 </p>
 
 <p align="center">
